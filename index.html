@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <header class="headings">
+        <h1>Expense Tracker</h1>
+        <h3>Track your daily expenses with ease</h3>
+    </header>
+    <main>
+        <h3 class="addExpHeading">Add Expense</h3>
+        <section class="addExpeContainer">
+            <div class="expeNameCont">
+                <label for="expeName">Expense Name:</label>
+                <input class="expeNameInp" type="text" name="" id="expeName" placeholder="Enter where you spend money">
+            </div>
+            <div class="expeAmounCont">
+                <label for="expeAmoun">Amount:</label>
+                <input class="expeAmountInp" type="text" name="expeAmoun" id="expeAmoun" placeholder="Enter your expend money">
+            </div>
+            <div class="expeCategories">
+                <label for="">Category of expense:</label>
+                <select name="categories" class="categories" id="">
+                    <option value="" >Select your Expense category</option>
+                    <option value="Housing">Housing: Rent, mortgage, utilities, maintenance</option>
+                    <option value="Food">Food: Groceries, dining out, snacks</option>
+                    <option value="Transportation">Transportation: Fuel, public transit, vehicle maintenance, insurance</option>
+                    <option value="Health">Health: Medical bills, medicines, health insurance</option>
+                    <option value="Education">Education: Tuition, books, courses, training</option>
+                    <option value="Entertainment">Entertainment: Movies, subscriptions, hobbies, travel, recharge</option>
+                    <option value="Savings & Investments">Savings & Investments: Emergency fund, retirement, stocks, mutual funds</option>
+                    <option value="Miscellaneous">Miscellaneous: Clothing, gifts, donations, personal care</option>
+                </select>
+            </div>
+            <div class="expeDate"> 
+                <label for="">Date:</label>
+                <input class="expeDateInp" type="date" name="" id="">
+            </div>
+        </section>
+        <div class="expeBtnsCont">
+            <button class = "addBtn">Add Expense</button>
+            <!-- <button class = "delBtn">Delete Expense</button> -->
+        </div>
+        <h3 class="expeListHeading">Expense List</h3>
+        <section class="expenseData">
+            <hr>
+            <table border="1">
+                <thead >
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody class="tableBody">
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>Footer: Stay mindful of your spending habits!</footer>
+    <script src="app.js"></script>
+</body>
+</html>
