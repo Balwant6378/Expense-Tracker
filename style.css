@@ -1,0 +1,147 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    background-color: #e5e5e5;
+}
+
+.headings{
+    text-align: center;
+    margin-top: 20px;
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+    background-color: #14213d;
+    color: #e5e5e5;
+}
+.addExpHeading{
+    margin-top: 10px;
+    background-color: white;
+    width: 30%;
+    position: relative;
+    left: 35%;
+    margin-bottom: 15px;
+    height: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.addExpeContainer{
+    /* border: 1px solid black; */
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    width: 60%;
+    height: 150px;
+    position: relative;
+    left: 18%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.expeNameCont label{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;;
+    font-size: 16.5px
+}
+.expeNameCont input{
+    margin-right: 20px;
+    border-radius: 5px;
+    height: 30px;
+    width: 300px;
+    background-color: #14213d;
+    color: #ffffff;
+}
+.expeAmounCont label{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;;
+    font-size: 16.5px
+}
+.expeAmounCont input{
+    margin-right: 20px;
+    border-radius: 5px;
+    height: 30px;
+    width: 300px;
+    background-color: #14213d;
+    color: #ffffff;
+}
+.expeCategories label{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;;
+    font-size: 16.5px
+}
+.expeCategories select{
+    margin-right: 20px;
+    border-radius: 5px;
+    height: 30px;
+    width: 470px;
+    background-color: #14213d;
+    color: #ffffff;
+}
+.expeDate label{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;;
+    font-size: 16.5px
+}
+.expeDate input{
+    margin-right: 20px;
+    border-radius: 5px;
+    height: 30px;
+    width: 110px;
+    background-color: #14213d;
+    color: #ffffff;
+}
+.expeAddBtn{
+    text-align: center;
+}
+.expeBtnsCont{
+    /* border: 1px solid black; */
+    width: 60%;
+    height: 40px;
+    position: relative;
+    left: 20%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.addBtn{
+    border-radius: 5px;
+    height: 30px;
+    width: 110px;
+    background-color: #fca311;
+    color: #14213d;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;;
+    font-size: 16.5px
+}
+.expeListHeading{
+    margin-top: 10px;
+    background-color: white;
+    width: 30%;
+    position: relative;
+    left: 35%;
+    margin-bottom: 15px;
+    height: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.expenseData{
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    width: 60%;
+    height: 150px;
+    position: relative;
+    left: 18%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+}
