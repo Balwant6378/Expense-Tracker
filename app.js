@@ -1,12 +1,3 @@
-// let expeName = document.querySelector(".expeNameInp");
-// let expeAmount = document.querySelector(".expeAmountInp");
-// let expeCategories = document.querySelector(".categories");
-// let expeDate = document.querySelector(".expeDateInp");
-// let addBtn = document.querySelector(".addBtn");
-// let delBtn = document.querySelector(".delBtn");
-// let tableBody = document.querySelector(".tableBody")
-
-
 class Expense{
     constructor(){
         this.addBtn = document.querySelector(".addBtn");
@@ -80,58 +71,6 @@ class Expense{
                 this.dateInput.value = "";
             }
         }
-    // expenseArr = [];
-    // getExpense(){
-    //     addBtn.addEventListener("click", () =>{
-    //         let expenseObj = {
-    //             name: expeName.value,
-    //             amount: expeAmount.value,
-    //             category: expeCategories.value,
-    //             date: expeDate.value
-    //         };
-    //         this.expenseArr.push(expenseObj);
-    //         console.log(this.expenseArr);
-    //         this.showData();
-    //     });
-    // }
-    // showData(){
-    //     tableBody.innerHTML = "";
-    //     this.expenseArr.forEach((item, index) =>{
-    //         tableBody.innerHTML +=
-    //         `<tr>
-    //             <td>${item.name}</td>
-    //             <td>${item.amount}</td>
-    //             <td>${item.category}</td>
-    //             <td>${item.date}</td>
-    //             <td><button class= "detete-btn" data-index = "${index}">Delete</button></td>
-    //         </tr>
-    //         `;
-    //         console.log(tableBody);
-    //     });
-    //     this.setupDeleteListeners();
-    // }
-    // setupDeleteListeners(){
-    //     const deleleButtons = document.querySelectorAll(".delete-btn");
-    //     deleleButtons.forEach(btn =>){
-    //         btn.onclick = (e) => {
-    //             const index = e.target.getAttribute('data-index');
-    //             this.expenseArr.sp
-
-    //         }
-    //     }
-
-    // }
-    // deleteExpense(){
-    //     delBtn.addEventListener("click", ()=>{
-    //         for(let i=0; i < this.expenseArr.length; i++){
-    //             if(this.expenseArr[i].name == this.tableBodyinnerText){
-    //                 this.tableBody.innerHTML = "";
-    //             }
-    //         }
-    //         deleteExpense();
-    //     });
-    // }
-
 
 let app = new Expense();
 app.init();
